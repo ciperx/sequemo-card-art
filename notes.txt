@@ -1,0 +1,9 @@
+How it was made. Every piece is drawn as code (SVG, hand-written vector paths), then rendered to PNG at 300 dpi and to PDF. No image-generation model was used, and no third-party artwork was used as an input or as a style reference.
+
+Tools: Python 3 with a small generator script (SVG paths), cairosvg for 300 dpi PNG/PDF export, PyMuPDF/Pillow for page assembly. Terms allow commercial use and transfer of the result; the vector source is included so the files stay editable.
+
+Fonts: DejaVu Sans Bold (Bitstream Vera / DejaVu licence, commercial use and redistribution allowed, including in rendered artwork). No other third-party material.
+
+Files: one ZIP with each piece as PNG and PDF at final size with 3 mm bleed on every side (card 69 x 94 mm, dessert 132 x 94 mm), the wordmark also as SVG vector, plus the SVG sources; this page shows every piece and the set together; design_statement.txt and notes.txt are plain text copies.
+
+I accept section 8.

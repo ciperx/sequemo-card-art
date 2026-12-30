@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="143mm" height="102mm" viewBox="0 0 143 102">
+<defs>
+  <pattern id="halftone" width="3" height="3" patternUnits="userSpaceOnUse">
+    <circle cx="1.2" cy="1.2" r="0.33" fill="#231a16" opacity="0.16"/>
+  </pattern>
+  <radialGradient id="scorch" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0%" stop-color="#1a0f0a" stop-opacity="0.92"/>
+    <stop offset="55%" stop-color="#c8442a" stop-opacity="0.55"/>
+    <stop offset="100%" stop-color="#e8912b" stop-opacity="0"/>
+  </radialGradient>
+</defs><rect width="143" height="102" fill="#2f4739"/><rect x="4" y="4" width="135" height="94" rx="4" fill="none" stroke="#f6ecd9" stroke-width="1.2"/><text x="71.5" y="51.0" text-anchor="middle" font-family="'DejaVu Sans','Bitstream Vera Sans',sans-serif" font-size="6" fill="#f6ecd9">¡SE QUEMÓ! · 95 CARDS · MADE WITH A LITTLE TOO MUCH HEAT</text></svg>

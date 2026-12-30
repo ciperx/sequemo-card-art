@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="143mm" height="70mm" viewBox="0 0 143 70">
+<defs>
+  <pattern id="halftone" width="3" height="3" patternUnits="userSpaceOnUse">
+    <circle cx="1.2" cy="1.2" r="0.33" fill="#231a16" opacity="0.16"/>
+  </pattern>
+  <radialGradient id="scorch" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0%" stop-color="#1a0f0a" stop-opacity="0.92"/>
+    <stop offset="55%" stop-color="#c8442a" stop-opacity="0.55"/>
+    <stop offset="100%" stop-color="#e8912b" stop-opacity="0"/>
+  </radialGradient>
+</defs><rect width="143" height="70" fill="none"/><g transform="translate(6,6)"><text x="0" y="15.563380281690142" font-family="'DejaVu Sans','Bitstream Vera Sans',sans-serif" font-size="18.30985915492958" letter-spacing="-0.4" fill="#231a16">¡SE QUEMÓ!</text><path d="M0 18.30985915492958 L 54.6 18.30985915492958 L 49.4 22.70422535211268 L 58.5 19.408450704225356 L 117.0 19.408450704225356" fill="none" stroke="#c8442a" stroke-width="2.746478873239437"/></g></svg>

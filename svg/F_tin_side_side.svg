@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="143mm" height="45mm" viewBox="0 0 143 45">
+<defs>
+  <pattern id="halftone" width="3" height="3" patternUnits="userSpaceOnUse">
+    <circle cx="1.2" cy="1.2" r="0.33" fill="#231a16" opacity="0.16"/>
+  </pattern>
+  <radialGradient id="scorch" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0%" stop-color="#1a0f0a" stop-opacity="0.92"/>
+    <stop offset="55%" stop-color="#c8442a" stop-opacity="0.55"/>
+    <stop offset="100%" stop-color="#e8912b" stop-opacity="0"/>
+  </radialGradient>
+</defs><rect width="143" height="45" fill="#c8442a"/><rect width="143" height="45" fill="url(#halftone)"/><text x="10" y="26" font-family="'DejaVu Sans','Bitstream Vera Sans',sans-serif" font-size="12" fill="#f6ecd9">95 CARDS</text><text x="10" y="37" font-family="'DejaVu Sans','Bitstream Vera Sans',sans-serif" font-size="4.6" fill="#f6ecd9">77 standard · 18 double-width dessert</text><g transform="translate(139,41) scale(-1,1)"><path d="M0 0 L -9.9 0 L -4.9 -1.8 L -7.0 -4.8 L -2.3 -3.7 L 0 -9.1 Z" fill="#231a16"/><path d="M0 0 L -6.0 0 L -4.9 -1.8 L -5.5 -3.4 L -2.3 -3.7 L 0 -6.0 Z" fill="#c8442a"/><circle cx="-2.9" cy="-1.6" r="0.57" fill="#e8912b"/><circle cx="-4.2" cy="-3.2" r="0.57" fill="#e8912b"/><circle cx="-1.5" cy="-3.2" r="0.57" fill="#e8912b"/></g></svg>
